@@ -6,3 +6,5 @@ Bu günlük, öğrendiğim konuları düzenlememe ve küçük başarılarımı k
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+
+| 20.12.2026 | JavaScript trim() Kullanımı | [javascript/trim.md](javascript/trim.md) |
